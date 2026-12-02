@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+campus.db*
+wwwroot/uploads/students/*
+!wwwroot/uploads/students/.gitkeep
+appsettings.Local.json
+*.log
