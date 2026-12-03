@@ -96,6 +96,23 @@ dotnet test CampusManagementSystem.Tests/CampusManagementSystem.Tests.csproj
 
 ![Профиль](docs/screenshots/student-profile.png)
 
+### Қосымша функционалдық дәлелдер
+
+Барлық қосымша скриншоттар нақты жұмыс істеп тұрған қолданбадан Admin рөлімен, **1920×1080** browser viewport өлшемінде түсірілді.
+
+| № | Сценарий | Скриншот |
+|---:|---|---|
+| 1 | Пагинацияның бірінші беті — 20 студенттің алғашқы 5 жазбасы | [01-pagination-first-page.png](docs/screenshots/01-pagination-first-page.png) |
+| 2 | Пагинацияның екінші беті — 6–10 жазбалар және белсенді 2-бет | [02-pagination-second-page.png](docs/screenshots/02-pagination-second-page.png) |
+| 3 | «Айдана» аты бойынша серверлік іздеу | [03-search-by-name.png](docs/screenshots/03-search-by-name.png) |
+| 4 | «Ақпараттық жүйелер» мамандығы бойынша іздеу | [04-search-by-specialty.png](docs/screenshots/04-search-by-specialty.png) |
+| 5 | Іздеу параметрінің екінші бетке өткенде сақталуы | [05-search-pagination.png](docs/screenshots/05-search-pagination.png) |
+| 6 | Нәтиже табылмағандағы арнайы empty state | [06-empty-search.png](docs/screenshots/06-empty-search.png) |
+| 7 | Нақты PNG аватары жүктелген уақытша студент профилі | [07-avatar-upload-success.png](docs/screenshots/07-avatar-upload-success.png) |
+| 8 | Нақты `.txt` файлы жіберілгендегі серверлік кеңейтім қатесі | [08-invalid-file-extension.png](docs/screenshots/08-invalid-file-extension.png) |
+| 9 | 2 100 000 байттық `.png` файлы жіберілгендегі 2 МБ шегі | [09-file-size-limit.png](docs/screenshots/09-file-size-limit.png) |
+| 10 | Тақырып батырмасымен қосылған қараңғы режим | [10-dark-mode.png](docs/screenshots/10-dark-mode.png) |
+
 ## Қауіпсіздік
 
 Файл өлшемі 2 МБ-пен шектеледі; кеңейтім, MIME, нақты декодталған формат, пиксель саны және path traversal қорғанысы тексеріледі. Файл атауы `Guid.NewGuid()` арқылы жасалады. CSRF үшін POST әрекеттерінде anti-forgery token, ал рөлдік операцияларда server-side authorization қолданылады. `X-Content-Type-Options: nosniff` тақырыбы қосылған. Толық талдау: [docs/security.md](docs/security.md).

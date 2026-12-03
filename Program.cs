@@ -28,7 +28,10 @@ app.UseStaticFiles(new StaticFileOptions
 {
     OnPrepareResponse = context =>
     {
-        if (context.File.Name.EndsWith(".html", StringComparison.OrdinalIgnoreCase) || context.File.Name.EndsWith(".js", StringComparison.OrdinalIgnoreCase))
+        var requestPath = context.Context.Request.Path;
+        if (requestPath.StartsWithSegments("/uploads/students") &&
+            (context.File.Name.EndsWith(".html", StringComparison.OrdinalIgnoreCase) ||
+             context.File.Name.EndsWith(".js", StringComparison.OrdinalIgnoreCase)))
             context.Context.Response.StatusCode = StatusCodes.Status404NotFound;
     }
 });
