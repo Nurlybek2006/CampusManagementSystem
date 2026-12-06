@@ -1,6 +1,6 @@
 # Campus Management System
 
-**Автор:** Sarsenbekuly Nurlibek  
+**Автор:** Sarsenbekuly Nurlybek  
 **Тапсырма:** ASP.NET Core MVC, 6-апта
 
 Campus Management System — студенттерді іздеу, беттерге бөлу, профильдерін басқару және қауіпсіз аватар жүктеу мүмкіндігі бар университеттік басқару жүйесі. Интерфейс толық қазақ тілінде, responsive Professional SaaS Dashboard стилінде жасалған.
